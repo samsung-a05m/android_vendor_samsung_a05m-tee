@@ -44,3 +44,9 @@ on early-fs && property:ro.boot.em.model=SM-A055M && property:ro.boot.bootloader
     # TEEgris
     mount none /vendor/tee/SM-A055M/TEE_K /vendor/tee bind
 
+
+# SM-A055M - A055MUBULDZJ1
+on early-fs && property:ro.boot.em.model=SM-A055M && property:ro.boot.bootloader=A055MUBULDZJ1
+    # TEEgris
+    mount none /vendor/tee/SM-A055M/TEE_L /vendor/tee bind
+
